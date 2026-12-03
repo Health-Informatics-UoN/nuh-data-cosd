@@ -1,0 +1,78 @@
+# Catalogue fields for the HDR UK Health Data Research Gateway, in HDRUK 4.1.0 shape.
+# The structural metadata (tables, columns, permitted values) is generated from
+# schemas/cosd.yaml, so it isn't repeated here. The publish tool also fills identifier,
+# version (the release version), issued, modified, revisions and summary.dataCustodian.
+#
+# Everything here is public once published, including as a DRAFT (readable by ID).
+# Field guidance: https://github.com/HDRUK/schemata-2/tree/master/hdr_schemata/models/HDRUK/4.1.0
+#
+
+summary:
+  title: NUH Cancer Outcomes and Services Dataset (COSD)
+  abstract: >-
+    Patient-level records of the cancer care pathway at Nottingham University Hospitals
+    NHS Trust from 2023 onwards, covering referral, diagnosis, staging, treatment,
+    multidisciplinary team review and recurrence or relapse.
+  contactPoint: andy.rae@nottingham.ac.uk
+  populationSize: 49,000
+  # doiName: add the Zenodo DOI here once one is minted.
+  keywords:
+    - cancer outcomes
+    - COSD
+    - oncology
+    - NHS
+    - Nottingham
+    - cancer pathway
+    - clinical
+
+documentation:
+  description: >-
+    A pseudonymised research view with one row per COSD record, covering primary and
+    non-primary (recurrence or relapse) cancer pathways. It covers patients' pseudonymised
+    NHS number, year and month of birth, gender, sexual orientation, ethnicity, GP practice
+    and Lower Layer Super Output Area; referral and first seen dates; diagnosis (ICD-10,
+    ICD-O-3 morphology and topography, SNOMED CT, basis of diagnosis, grade, performance
+    status); TNM and site-specific staging; diagnostic procedures (OPCS-4, SNOMED CT);
+    treatment episodes, including surgery; height, weight and BMI; lifestyle; holistic
+    needs assessment; multidisciplinary team meetings; acute oncology assessments;
+    laboratory results (LDH, beta-hCG, AFP); and imaging (NICIP, SNOMED CT). The full data
+    dictionary is at https://health-informatics-uon.github.io/nuh-data-cosd/. Access
+    requires a data access request.
+
+coverage:
+  spatial: Nottinghamshire, England
+  # typicalAgeRangeMin / typicalAgeRangeMax: add once the age range is confirmed.
+
+provenance:
+  origin:
+    purpose: [Care, Statutory]
+    source: [EPR]
+    collectionSource:
+      - Secondary care - In-patients
+      - Secondary care - Outpatients
+    datasetType:
+      - name: Health and disease
+        subTypes: [Cancer]
+      - name: Treatments/Interventions
+        subTypes: [Therapeutic]
+  temporal:
+    publishingFrequency: TODO one of Static, Irregular, Continuous, Annual, Quarterly, Monthly, ...
+    startDate: "2023-01-01"
+    # No endDate for an ongoing dataset: HDRUK allows "CONTINUOUS", but the Gateway's
+    # translation (TRASER, to GWDM 2.2) rejects it.
+    timeLag: 2-6 months
+
+accessibility:
+  access:
+    accessRights: https://health-informatics-uon.github.io/FAIRdata4Research/
+    accessServiceCategory: TRE/SDE
+    jurisdiction: [GB-ENG]
+    dataController: Nottingham University Hospitals NHS Trust
+  formatAndStandards:
+    # NICIP has no HDRUK vocabulary code, so it is not listed.
+    vocabularyEncodingScheme: [ICD10, ICDO3, SNOMED CT, OPCS4]
+    conformsTo: [NHS DATA DICTIONARY]
+    language: [en]
+    format: [CSV]
+
+observations: []
