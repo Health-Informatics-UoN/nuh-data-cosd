@@ -14,7 +14,7 @@ summary:
     NHS Trust from 2023 onwards, covering referral, diagnosis, staging, treatment,
     multidisciplinary team review and recurrence or relapse.
   contactPoint: andy.rae@nottingham.ac.uk
-  populationSize: 49,000
+  populationSize: 49000
   doiName: 10.5281/zenodo.24778149
   keywords:
     - cancer outcomes
