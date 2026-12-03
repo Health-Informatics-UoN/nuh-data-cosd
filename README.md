@@ -1,5 +1,6 @@
 # NUH COSD Research Metadata
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24778149.svg)](https://doi.org/10.5281/zenodo.24778149)
 [![MIT License][license-badge]][repo]
 [![Repo][github-badge]][repo]
 [![Releases][releases-badge]][releases]
