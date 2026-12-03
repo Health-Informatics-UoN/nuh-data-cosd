@@ -57,7 +57,7 @@ provenance:
       - name: Treatments/Interventions
         subTypes: [Therapeutic]
   temporal:
-    publishingFrequency: TODO one of Static, Irregular, Continuous, Annual, Quarterly, Monthly, ...
+    publishingFrequency: Quarterly
     startDate: "2023-01-01"
     # No endDate for an ongoing dataset: HDRUK allows "CONTINUOUS", but the Gateway's
     # translation (TRASER, to GWDM 2.2) rejects it.
